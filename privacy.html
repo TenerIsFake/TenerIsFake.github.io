@@ -1,57 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Yissian Translator</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 680px;
-      margin: 60px auto;
-      padding: 0 24px;
-      color: #1a1a1a;
-      line-height: 1.6;
-    }
-    h1 { font-size: 1.6rem; margin-bottom: 4px; }
-    .meta { color: #666; font-size: 0.875rem; margin-bottom: 32px; }
-    h2 { font-size: 1.1rem; margin-top: 28px; }
-    p { margin: 8px 0; }
-    a { color: #5b21b6; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yissian — Privacy Policy</title>
+<style>
+  :root { --bg:#06090f; --surface:#0d1320; --border:#1e2d42; --accent:#ffb454; --text:#e8f0fe; --dim:#6b8aad; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.65; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
+  h1 { font-size:28px; margin-bottom:4px; } h1 span { color:var(--accent); }
+  .date { color:var(--dim); font-size:14px; margin-bottom:32px; }
+  h2 { font-size:19px; margin:28px 0 10px; color:var(--accent); }
+  p, li { color:var(--text); font-size:15px; margin-bottom:10px; }
+  ul { padding-left:22px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin:18px 0; }
+  a { color:var(--accent); }
+</style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p class="meta">Yissian Translator &mdash; Last updated May 2026</p>
+<main>
+  <h1>Yiss<span>ian</span> — Privacy Policy</h1>
+  <p class="date">Effective: August 29, 2026 · Applies to the Yissian mobile apps for iOS and Android.</p>
 
-  <p>
-    <strong>Yissian Translator collects no data.</strong>
-    The app runs entirely on your device. No information you type is sent to any server,
-    stored remotely, or shared with any third party.
-  </p>
+  <div class="card">
+    <p><strong>The short version:</strong> Yissian is a wordplay app. The text you transform is processed on your device and is never sent to us — we have no server, no accounts, and no analytics. Two features do reach the internet, and they are described below so there are no surprises.</p>
+  </div>
 
-  <h2>What we collect</h2>
-  <p>Nothing. The translation engine runs locally on your device.</p>
+  <h2>What stays on your device</h2>
+  <ul>
+    <li>Everything you type into the transformer, and every result it produces.</li>
+    <li>Your history of past transforms, stored locally so you can revisit them. Clearing history removes it from the device.</li>
+    <li>Your saved preferences and, on Android, a locally cached record of whether an upgrade has been purchased.</li>
+  </ul>
+  <p>This information is stored only on your device (and in your own device backups, which you control). We do not transmit it, store it, or have any way to see it.</p>
 
-  <h2>Data storage</h2>
-  <p>
-    Translation history is stored only in your device's local storage and never leaves your device.
-    You can clear it at any time by deleting the app.
-  </p>
+  <h2>What leaves your device, and why</h2>
+  <ul>
+    <li><strong>Web page transforms.</strong> If you paste a link into the web transform screen, the app fetches that page <em>directly from your device</em> so it can transform the text. That request goes to the website you chose, not to us. As with opening the link in any browser, the site you requested can see your IP address and standard request information. We never see the link, and the page content is not sent to us or retained after the transform.</li>
+    <li><strong>Word-list updates.</strong> The app periodically fetches a small public JSON file of word overrides from GitHub so the dialect can be refined without an app update. This request contains no information about you or what you have typed. GitHub, as the host, can see the IP address making the request.</li>
+    <li><strong>Purchases (Android only).</strong> If you buy an upgrade on Android, the purchase is handled by Google Play and validated through RevenueCat using an anonymous, app-generated identifier. We never see your payment details. <strong>The iOS version has no purchases.</strong></li>
+    <li><strong>Advertising (Android only).</strong> The Android version may display ads supplied by Google AdMob, which uses device and advertising identifiers to serve them; see Google's policies for details. <strong>The iOS version contains no ads and no advertising SDK.</strong></li>
+  </ul>
 
-  <h2>Third-party services</h2>
-  <p>
-    The app may fetch an updated word-override list from GitHub (a plain JSON file).
-    This request is outbound-only and no identifying information is attached.
-  </p>
+  <h2>What we deliberately do not do</h2>
+  <ul>
+    <li>No analytics SDKs, no crash reporting, no behavioral profiling.</li>
+    <li>No accounts. No email address, phone number, or sign-in is required or requested.</li>
+    <li>No selling or sharing of personal data.</li>
+    <li>No collection or transmission of the text you transform.</li>
+  </ul>
 
-  <h2>Analytics</h2>
-  <p>None. No tracking, no analytics, no crash reporting.</p>
+  <h2>Children</h2>
+  <p>Yissian is suitable for general audiences and is not directed at children under 13. It does not knowingly collect personal information from anyone, including children. Note that the transformer works on whatever text you type into it, so the output reflects your own input.</p>
+
+  <h2>Your choices</h2>
+  <p>You can clear your transform history in the app at any time. Uninstalling the app removes all locally stored data. Because we hold no data about you, there is nothing for us to delete on request — but you are welcome to ask any question you like at the address below.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes materially, the effective date above will be updated and the revised policy will be published at this address before the change takes effect in a released version of the app.</p>
 
   <h2>Contact</h2>
-  <p>
-    Questions? Reach out at
-    <a href="mailto:tenerjenkins@gmail.com">tenerjenkins@gmail.com</a>.
-  </p>
+  <p>Questions about this policy or the app: <a href="mailto:tenerjenkins@gmail.com">tenerjenkins@gmail.com</a></p>
+</main>
 </body>
 </html>
